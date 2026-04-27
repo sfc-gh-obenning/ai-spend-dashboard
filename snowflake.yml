@@ -1,0 +1,17 @@
+definition_version: 2
+entities:
+  AI_SPEND_DASHBOARD:
+    type: streamlit
+    identifier:
+      name: AI_SPEND_DASHBOARD
+      database: OBENNING_DEMOS
+      schema: DASHBOARDS
+    query_warehouse: COMPUTE_WH
+    runtime_name: SYSTEM$ST_CONTAINER_RUNTIME_PY3_11
+    compute_pool: CF_STREAMLIT_POOL
+    external_access_integrations:
+      - PYPI_ACCESS_INTEGRATION
+    main_file: streamlit_app.py
+    artifacts:
+      - streamlit_app.py
+      - pyproject.toml
